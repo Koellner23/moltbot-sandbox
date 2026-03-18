@@ -34,6 +34,42 @@
   width: 100%;
 }
 
+.app-main-full {
+  flex: 1;
+  width: 100%;
+}
+
+/* Navigation tabs */
+.app-nav {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.app-nav-tab {
+  background: transparent;
+  border: 1px solid var(--border-color, rgba(123, 47, 190, 0.3));
+  color: var(--text-secondary, #94a3b8);
+  padding: 6px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.app-nav-tab:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary, #e2e8f0);
+}
+
+.app-nav-tab.active {
+  background: linear-gradient(135deg, rgba(255, 0, 144, 0.15), rgba(123, 47, 190, 0.15));
+  border-color: rgba(255, 0, 144, 0.5);
+  color: #ff0090;
+  font-weight: 600;
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .app-header {
